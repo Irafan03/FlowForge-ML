@@ -1,0 +1,39 @@
+{
+  "dataset": "scikit-learn load_breast_cancer (Wisconsin Diagnostic Breast Cancer)",
+  "target_names": {
+    "0": "malignant",
+    "1": "benign"
+  },
+  "model": "StandardScaler + LogisticRegression",
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratified": true
+  },
+  "metrics": {
+    "accuracy": 0.9824561403508771,
+    "balanced_accuracy": 0.9811507936507937,
+    "precision_malignant": 0.9761904761904762,
+    "recall_malignant": 0.9761904761904762,
+    "f1_malignant": 0.9761904761904762,
+    "roc_auc_malignant": 0.9953703703703705,
+    "confusion_matrix_labels_0_malignant_1_benign": [
+      [
+        41,
+        1
+      ],
+      [
+        1,
+        71
+      ]
+    ],
+    "test_samples": 114
+  },
+  "tracking": {
+    "run_id": "f34485c8c4d0467cacc5fd0e2f010887",
+    "experiment_id": "1",
+    "tracking_uri": "http://127.0.0.1:5050",
+    "model_id": "m-ba53c3ad063f441bac44584383e3915f",
+    "model_uri": "models:/m-ba53c3ad063f441bac44584383e3915f"
+  }
+}

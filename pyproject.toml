@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flowforge-ml"
+version = "0.1.0"
+description = "FlowForge ML training, MLflow tracking, and local inference API"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "joblib>=1.3,<2",
+    "fastapi>=0.115,<1",
+    "mlflow>=3.0,<4",
+    "pandas>=2.0,<4",
+    "scikit-learn>=1.4,<2",
+    "uvicorn>=0.30,<1",
+]
+
+[project.optional-dependencies]
+dev = ["httpx>=0.27,<1", "pytest>=8,<10"]
+
+[project.scripts]
+flowforge-train = "flowforge_ml.train:main"
+flowforge-api = "flowforge_ml.api:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
